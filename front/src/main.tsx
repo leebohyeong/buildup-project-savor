@@ -1,6 +1,7 @@
 import { BrowserRouter } from "react-router";
 import { createRoot } from "react-dom/client";
-import "./index.css";
+import "./assets/scss/reset.scss";
+import "./assets/scss/common.scss";
 import App from "./App.tsx";
 
 createRoot(document.getElementById("root")!).render(

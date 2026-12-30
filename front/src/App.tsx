@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router";
+import { Route, Routes } from "react-router";
 import LandingPage from "./pages/LandingPage";
 import LoginPage from "./pages/LoginPage";
 import SignupPage from "./pages/SignupPage";
@@ -9,8 +9,6 @@ import DiaryDetailPage from "./pages/DiaryDetailPage";
 import DiaryWritePage from "./pages/DiaryWritePage";
 import ProfilePage from "./pages/ProfilePage";
 import NotFoundPage from "./pages/NotFoundPage";
-
-import "./App.css";
 
 function App() {
   return (
